@@ -150,5 +150,3 @@ if __name__ == "__main__":
 # --- 4. ---
 # If I expanded the project, I would add a file browser menu that automatically lists all .txt files in the directory 
 # so the user can choose from a numbered list instead of typing filenames manually.
-
-
